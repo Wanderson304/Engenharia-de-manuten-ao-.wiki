@@ -1,1 +1,0 @@
-**Gestão Estratégica de Manutenção**
