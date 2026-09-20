@@ -4,7 +4,9 @@
 [PCM - Planejamento e Controle da Manutenção](https://www.udemy.com/course/pcm-ale_treinamentos/?srsltid=AU7gw4XlGIvBwtixDm418CPxRd1jFJqbOVUsCFOjmcxQcne-mNDYKQP7&couponCode=26BBPAA2MX) <br>
 [Formação completa em Planejamento e Controle da Manutenção](https://cursos.engeteles.com.br/curso-de-pcm/) <br>
 
+[Curso Gestão de ativos](https://cursos.engeteles.com.br/curso-de-gestao-de-ativos/) <br>
+[Curso Gestão Financeira da Manutenção](https://cursos.engeteles.com.br/curso-gfm/) <br>
+
 **Outros**
 
-[Curso Gestão Financeira da Manutenção](https://cursos.engeteles.com.br/curso-gfm/) <br>
-[Curso Gestão de ativos](https://cursos.engeteles.com.br/curso-de-gestao-de-ativos/) <br>
+????
