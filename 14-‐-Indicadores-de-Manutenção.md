@@ -4,4 +4,8 @@
 [Como calcular: MTBF, MTTR, Disponibilidade](https://www.youtube.com/watch?v=r8JqfGLgRE8) <br>
 [Indicadores de Manutenção!](https://www.youtube.com/playlist?list=PL00OUIZvB0ehroj3Q0TSozXqExsV24xxZ) <br>
 [Como se calcula a disponibilidade? | Manutenção em Ação](https://www.youtube.com/watch?v=MJTlUTan0hs) <br>
+
+[MTBF, MTTR E DISPONIBILIDADE - DASHBOARD DE MANUTENÇÃO](https://www.youtube.com/watch?v=c9OEMmO6xgE) <br>
 [Dashboard de Manutenção Excel - MTTR e MTBF](https://www.youtube.com/watch?v=v_U8ivR4_eg) - [[BASE]] <br>
+[Dashboard de Manutenção (MTTR e MTBF) no Power BI!](https://www.youtube.com/watch?v=e9UdVHGpXVY) - [[BASE]] <br>
+[O que é e como calcular o MTBF, MTTR e Disponibilidade | Power BI](https://www.youtube.com/watch?v=9S5IeZrYMu0) <br>
