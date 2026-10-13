@@ -10,4 +10,4 @@
 
 **Outros**
 
-????
+[Entenda os Principais Tipos de Manutenção Corretiva, Preventiva e Preditiva](https://www.youtube.com/watch?v=e5Jjz2XiNTI&list=PLK-nFQyHlmR4iD4s-lX4P49O2klImmmYR) <br>
