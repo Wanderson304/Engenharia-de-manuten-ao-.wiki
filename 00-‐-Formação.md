@@ -11,4 +11,4 @@
 **Outros**
 
 [Mapa Vizual da Manutenção](https://manutencao.lexetto.com/?utm_source=FB&utm_campaign=LEXETTO%20%7C%20Manuten%C3%A7%C3%A3o%20Industrial%20na%20Pr%C3%A1tica%20%7C%20ABO%201-1-1%20%7C%20%C3%82ngulos%20K06%E2%80%93K10%20%7C%20Posicionamentos%20A%2B%7C52593190600294&utm_medium=K08%20Tudo%20no%20celular%20%7C%20BR%20%7C%2018%2B%20%7C%20Aberto%20(A%2B)%20%7C%20Posic.%20A%2B%20%7C%20Compra%20%7C%20R%2425%2Fdia%7C52593190636294&utm_content=K08%20%7C%20Tudo%20no%20celular%20%7C%20Remotion%20v1%7C52593191284894&utm_term=Instagram_Feed&xcod=FBhQwK21wXxRLEXETTO%20%7C%20Manuten%C3%A7%C3%A3o%20Industrial%20na%20Pr%C3%A1tica%20%7C%20ABO%201-1-1%20%7C%20%C3%82ngulos%20K06%E2%80%93K10%20%7C%20Posicionamentos%20A%2B%7C52593190600294hQwK21wXxRK08%20Tudo%20no%20celular%20%7C%20BR%20) <br>
-[Entenda os Principais Tipos de Manutenção Corretiva, Preventiva e Preditiva](https://www.youtube.com/watch?v=e5Jjz2XiNTI&list=PLK-nFQyHlmR4iD4s-lX4P49O2klImmmYR) <br>
+[Entenda os Principais Tipos de Manutenção Corretiva, Preventiva e Preditiva](https://www.youtube.com/watch?v=e5Jjz2XiNTI&list=PLK-nFQyHlmR4iD4s-lX4P49O2klImmmYR) - [[BASE]] <br>
